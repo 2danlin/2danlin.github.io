@@ -17,7 +17,7 @@
 - authors: 'Wenfei Fan, Lihang Fan, <strong>Dandan Lin</strong><sup>*</sup>, Min Xie'
   title: 'Explaining GNN-based Recommendations in Logic'
   venue: 'The 51st International Conference on Very Large Data Bases (<strong>VLDB</strong>), London, UK on September 1-5, 2025'
-  pdf: /assets/papers/gnn-rec-logic-vldb2025.pdf
+  pdf: /assets/papers/makex-vldb2025.pdf
 
 - authors: 'Quan Li, Yun Tian, Xiyuan Wang, Laixin Xie, <strong>Dandan Lin</strong>, Lingling Yi, Xiaojuan Ma'
   title: 'MetapathVis: Inspecting the Effect of Metapath in Heterogeneous Network Embedding via Visual Analytics'
