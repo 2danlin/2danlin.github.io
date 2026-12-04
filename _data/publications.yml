@@ -1,0 +1,62 @@
+
+- authors: 'Wenfei Fan, Kehang Pang, <strong>Dandan Lin</strong><sup>*</sup>'
+  title: 'OpenMind: Query-Time Diversification via Logical Rules'
+  venue: 'The 53rd International Conference on Very Large Data Bases (<strong>VLDB</strong>), Athens, Greece on August 23 - 27, 2027'
+  pdf: /assets/papers/openmind-vldb2027.pdf
+
+- authors: 'Kehang Pang, Wenfei Fan, Min Xie, <strong>Dandan Lin</strong>'
+  title: 'Explaining GNN Negatives Globally and Locally'
+  venue: 'The 42nd IEEE International Conference on Data Engineering (<strong>ICDE</strong>), Montréal, Canada on May 4-8, 2026'
+  pdf: /assets/papers/gnn-negatives-icde2026.pdf
+
+- authors: 'Qiwei Wang<sup>#</sup>, <strong>Dandan Lin</strong><sup>#</sup>, Wenqing Lin<sup>*</sup>, Ziming Wu'
+  title: 'FROG: Effective Friend Recommendation in Online Games via Modality-aware User Preferences'
+  venue: 'The 48th International ACM SIGIR Conference On Research and Development in Information Retrieval (<strong>SIGIR</strong>), Padua, Italy on July 13-17, 2025'
+  pdf: /assets/papers/frog-sigir2025.pdf
+
+- authors: 'Wenfei Fan, Lihang Fan, <strong>Dandan Lin</strong><sup>*</sup>, Min Xie'
+  title: 'Explaining GNN-based Recommendations in Logic'
+  venue: 'The 51st International Conference on Very Large Data Bases (<strong>VLDB</strong>), London, UK on September 1-5, 2025'
+  pdf: /assets/papers/gnn-rec-logic-vldb2025.pdf
+
+- authors: 'Quan Li, Yun Tian, Xiyuan Wang, Laixin Xie, <strong>Dandan Lin</strong>, Lingling Yi, Xiaojuan Ma'
+  title: 'MetapathVis: Inspecting the Effect of Metapath in Heterogeneous Network Embedding via Visual Analytics'
+  venue: 'Computer Graphics Forum (<strong>CGF</strong>), 2025'
+  pdf: /assets/papers/metapathvis-cgf2025.pdf
+
+- authors: 'Xing Huang, <strong>Dandan Lin</strong><sup>o</sup>, Weiyi Huang, Shijie Sun, Jie Wen, Chuan Chen'
+  title: 'PlatoD2GL: An Efficient Dynamic Deep Graph Learning System for Graph Neural Network Training on Billion-Scale Graphs'
+  venue: 'The 40th IEEE International Conference on Data Engineering (<strong>ICDE</strong>), Utrecht, Netherlands on May 13-16, 2024'
+  pdf: /assets/papers/platod2gl-icde2024.pdf
+
+- authors: 'Qintian Guo<sup>#</sup>, <strong>Dandan Lin</strong><sup>#</sup><sup>*</sup>, Sibo Wang, Raymond Chi-Wing Wong, Wenqing Lin'
+  title: 'Efficient Algorithms for Group Hitting Probability Queries on Large Graphs'
+  venue: 'IEEE Transactions on Knowledge and Data Engineering (<strong>TKDE</strong>), 2024'
+  pdf: /assets/papers/group-hitting-tkde2024.pdf
+
+- authors: 'Jiawei Zheng, Hao Gu, Chonggang Song, <strong>Dandan Lin</strong>, Lingling Yi, and Chuan Chen'
+  title: 'Dual Interests-Aligned Graph Auto-Encoders for Cross-domain Recommendation in WeChat'
+  venue: 'Proceedings of the 32nd ACM International Conference on Information and Knowledge Management (<strong>CIKM</strong>), Birmingham, United Kingdom on Oct. 21 - 25, 2023'
+  pdf: /assets/papers/dual-gae-cikm2023.pdf
+
+- authors: '<strong>Dandan Lin</strong>, Victor Junqiu Wei<sup>*</sup>, and Raymond Chi-Wing Wong<sup>o</sup>'
+  title: 'Effective and Scalable Manifold Ranking-based Image Retrieval with Output Bound'
+  venue: 'ACM Transactions on Knowledge Discovery from Data (<strong>TKDD</strong>), pp1-31, Vol. 17, No. 5, April 2023'
+  pdf: /assets/papers/manifold-ranking-tkdd2023.pdf
+
+- authors: '<strong>Dandan Lin</strong>, Shijie Sun, Jingtao Ding<sup>*</sup>, Xuehan Ke, Hao Gu, Xing Huang, Chonggang Song, Xuri Zhang, Lingling Yi, Jie Wen, and Chuan Chen'
+  title: 'PlatoGL: Effective and Scalable Deep Graph Learning System for Graph-enhanced Real-Time Recommendation'
+  venue: 'The Proceedings of the 31st ACM International Conference on Information &amp; Knowledge Management (<strong>CIKM</strong>), Atlanta, GA, USA, 2022'
+  pdf: /assets/papers/platogl-cikm2022.pdf
+
+- authors: '<strong>Dandan Lin</strong>, Raymond Chi-Wing Wong<sup>o</sup>, Min Xie, and Victor Junqiu Wei'
+  title: 'Index-Free Approach with Theoretical Guarantee for Efficient Random Walk with Restart Query'
+  venue: 'The 36th IEEE International Conference on Data Engineering (<strong>ICDE</strong>), Dallas, Texas, USA on April 20-24, 2020'
+  note: '(Acceptance = 129/662 = 19.49%)'
+  pdf: /assets/papers/rwr-icde2020.pdf
+
+- authors: '<strong>Dandan Lin</strong>, Victor Junqiu Wei, and Raymond Chi-Wing Wong<sup>o</sup>'
+  title: 'First Index-Free Manifold Ranking-based Image Retrieval with Output Bound'
+  venue: 'The 19th IEEE International Conference on Data Mining (<strong>ICDM</strong>), Beijing, China on November 8-11, 2019'
+  note: '(Acceptance = 194/1046 = 18.55%)'
+  pdf: /assets/papers/manifold-ranking-icdm2019.pdf
